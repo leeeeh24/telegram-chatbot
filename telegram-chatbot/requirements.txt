@@ -1,0 +1,8 @@
+python-telegram-bot
+openai
+pinecone-client
+langchain
+supabase
+python-dotenv
+pandas
+requests
